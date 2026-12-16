@@ -1,0 +1,19 @@
+{
+  "name": "vd-cj-frontend",
+  "version": "1.0.0",
+  "description": "VD_CJ 视频拆解应用前端",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.3.8",
+    "axios": "^1.6.2",
+    "element-plus": "^2.4.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.5.2",
+    "vite": "^5.0.6"
+  }
+}
